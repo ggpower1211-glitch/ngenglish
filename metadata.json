@@ -1,0 +1,7 @@
+{
+  "name": "Ngenglish AI Agent",
+  "description": "A proactive AI English Learning Agent for TechnoFest 2026. Features real-time voice coaching, mastery tracking, and creative learning missions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
